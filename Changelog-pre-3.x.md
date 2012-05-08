@@ -1,16 +1,28 @@
-This is purely an archive of the changelog for versions prior to 3.0. Please see the current [changelog for 3.x branch](https://github.com/jocelynmallon/apkmanager/wiki/Changelog-v3.x) for all new changes.
+###APK Manager for Mac OS X
+
+**version: 3.0a**  
+**Tue. May 08, 2012**
+
+[CC (by-nc-sa)](http://creativecommons.org/licenses/by-nc-sa/3.0/) Jocelyn Mallon, 2011-2012  
+[http://girlintroverted.wordpress.com](http://girlintroverted.wordpress.com)
+
+Original windows version (C) 2010 by Daneshm90  
+Adapted from Linux version, by farmatito 2010
 ******
-v 2.2.5 - April 28, 2012
+**This is purely an archive of the changelog for versions prior to 3.0.  
+Please see the current [changelog for 3.x branch](https://github.com/jocelynmallon/apkmanager/wiki/Changelog-v3.x) for all new changes.**
+******
+**v 2.2.5 - April 28, 2012**
 ******
 1. Fixed "adb log" function. I have no idea how or when I broke this, but it was yet another boneheaded mistake.
 
 ******
-v 2.2.4 - April 28, 2012
+**v 2.2.4 - April 28, 2012**
 ******
 1. Fixed a bug in the "batch sign with private key" option that would cause the signing process to fail if the key and keystore password weren't identical.
 
 ******
-v 2.2.3 - April 24, 2012
+**v 2.2.3 - April 24, 2012**
 ******
 1. I'm retarded and somehow failed to include zipalign in every release. Fixed.
 2. Added zipalign path information to debug/binary info screen.
@@ -18,7 +30,7 @@ v 2.2.3 - April 24, 2012
 4. Fixed an obscure bug that could cause infinite loop in the function to check and set png optimization tool.
 
 ******
-v 2.2.2 - April 20, 2012
+**v 2.2.2 - April 20, 2012**
 ******
 1. Updated 32-bit optipng to v0.7.1 (Somehow I forgot to update the 32-bit binary when I last updated the 64-bit version)
 2. Minor changes to the way debug/binary version info is scraped and displayed. I personally think this new method is cleaner, and more consistent.
@@ -26,12 +38,12 @@ v 2.2.2 - April 20, 2012
 4. Updated other/Migrate.sh to dynamically pull the APKManager version banner from whichever other/Script.sh version is present, when its run. This should mean the end of unnecessary updates to Migration Utility.dmg, purely to bump the APK Manager version information.
 
 ******
-v 2.2.1 - April 17, 2012
+**v 2.2.1 - April 17, 2012**
 ******
 1. Updated pngcrush to 1.7.27
 
 ******
-v 2.2 - April 16, 2012
+**v 2.2 - April 16, 2012**
 ******
 1. Integrated color scheme selection into main APK Manager script. Before now, color selection during setup called its own separate copy of the main APK Manager script: other/script.sh or other/script_black_text.sh. The new method has several benefits:
     1. simplifies the setup process, one simple continue/cancel dialogue.
@@ -46,30 +58,30 @@ v 2.2 - April 16, 2012
 7. Updated portions of both README.txt and TIPS.txt
 
 ******
-v 2.1.2 - April 15, 2012
+**v 2.1.2 - April 15, 2012**
 ******
 1. Fix bug with decompile/compile resource errors due to old framework files not being deleted when changing apktool.jar versions.
 2. Added 2 new apktool versions, an upgraded 1.4.2 version, and 1.4.3 ICS Mod. For most instances, 1.4.3 is still the best option to use.
 
 ******
-v 2.1.1 - April 14, 2012
+**v 2.1.1 - April 14, 2012**
 ******
 1. Fix brain-dead mistake regarding user settings & private key migration.
 
 ******
-v 2.1 - April 14, 2012
+**v 2.1 - April 14, 2012**
 ******
 1. Migrated private key/keystore storage to user $HOME/.apkmanager/.keystores directory, to prevent unintended/accidental loss of private keys when upgrading apk manager.
 2. Moved all user settings to $HOME/.apkmanager directory to preserve settings when upgrading to new versions of apk manager.
 3. Updated copyright/CC info in all files.
 
 ******
-v 2.0.1 - April 12, 2012
+**v 2.0.1 - April 12, 2012**
 ******
 1. Hotfix for bug with private key creation, signing, etc.
 
 ******
-v 2.0 - April 12, 2012
+**v 2.0 - April 12, 2012**
 ******
 1. Back from the dead (well, for now at least)!
 2. Repackaged in a .dmg file to alleviate unzip/setup errors.
@@ -91,7 +103,7 @@ v 2.0 - April 12, 2012
 13. Updated adb to v1.0.29
 
 ******
-v 1.2.1 - October 18, 2011
+**v 1.2.1 - October 18, 2011**
 ******
 1. Fixed a really bad bug in the startup error checking code.
 2. Cleaned up error checking yet again, and added wider range of error/exit codes, in case APK Manager exits prematurely. Please see the listing of codes in TIPS.txt.
@@ -100,7 +112,7 @@ v 1.2.1 - October 18, 2011
 5. Added a fail-safe 'adb kill-server' on successful exit/quit.
 
 ******
-v 1.2 - October 10, 2011
+**v 1.2 - October 10, 2011**
 ******
 1. Added another png optimization tool, "pngout." Due to licensing restrictions however, the binary cannot be redistributed with APK Manager. Instead, APK Manager will prompt the user on first use to download and install pngout. This entire process is automated, and all progress is shown.
 2. Added Sublime Text 2 to the list of text editor/log viewing apps.
@@ -109,7 +121,7 @@ v 1.2 - October 10, 2011
 5. Re-worked the adblog.txt function, all instructions have been moved to the main APK Manager screen, and the process is now automated. It runs adb kill-server then adb wait-for-device, then uses a timeout script to run adb logcat for ten seconds, saving the output to adblog.txt. After ten seconds, it runs adb kill-server again, closes the new terminal tab, and returns to debug menu.
 
 ******
-v 1.1 - October 8, 2011
+**v 1.1 - October 8, 2011**
 ******
 1. Migrating some code back to 'portable' standards to switch script back to normal /bin/sh environment, in case users have a shell other than bash set.
 2. Increased overall width to 90 columns, it just looks and feels better than the old/odball setting of 82 columns.
@@ -123,7 +135,7 @@ v 1.1 - October 8, 2011
 10. Cleaned up debug info scraping/gathering yet again, it should now properly force a rebuild of the info if it detects changes in kernel architecture from last time APKManager was launched.
 
 ******
-v 1.0 - October 1, 2011
+**v 1.0 - October 1, 2011**
 ******
 1. removed even more leftover/unused code from v0.9.7-v0.9.9 function re-writes.
 2. updated TIPS.txt with a few extra tips about system apk files, and also APKManager errors in general.
@@ -147,7 +159,7 @@ v 1.0 - October 1, 2011
 20. Added an option to "clean files/folders" menu to reset apktool.jar to the newest version available. Yes, redundant, but it can also save steps and time if someone forgets to change apktool back after using an older version.
 
 ******
-v 0.9.9 (RC3) - September 27, 2011
+**v 0.9.9 (RC3) - September 27, 2011**
 ******
 1. Added user-selectable APKtool version (includes 1.3.1, 1.3.2, 1.3.2 HC mod 1.4.1 and 1.4.2beta (patched for Android version 3.2 support) by default.
 2. re-arranged debug menu, yet again, to add the apktool option.
@@ -167,7 +179,7 @@ v 0.9.9 (RC3) - September 27, 2011
 16. Double, Triple, Quadruple checked error-checking code, and cleaned up, modified, and removed whenever necessary
  
 ******
-v 0.9.8.1 (RC2) - September 24, 2011
+**v 0.9.8.1 (RC2) - September 24, 2011**
 ******
 1. moved changelog out of script, and into this file, hooray!
 2. added option to debug menu to open/read CHANGELOG.txt
@@ -183,14 +195,14 @@ v 0.9.8.1 (RC2) - September 24, 2011
 12. cleaned up unused and duplicate code throughout entire script
 
 ******
-v 0.9.8 (RC2) - September 23, 2011
+**v 0.9.8 (RC2) - September 23, 2011**
 ******
 1. added advanced signing menu, option 13 on main menu
 2. this includes private key generation and options
 3. switched included font to Bitstream Vera Sans Mono
 
 ******
-v 0.9.7 (RC1) - September 21, 2011
+**v 0.9.7 (RC1) - September 21, 2011**
 ******
 1. greatly improved adblog.txt generation solution
 2. added advanced adb push option (asb shell stop, push, shell start)
@@ -201,13 +213,13 @@ v 0.9.7 (RC1) - September 21, 2011
 7. radically cleaned up script flow, etc.
 
 ******
-v 0.9.6 - September 20, 2011
+**v 0.9.6 - September 20, 2011**
 ******
 1. added log view app error checking, to ensure command line tools for selected app have been installed on the users system
 2. added Coda to text editor options
 
 ******
-v 0.9.5 - September 20, 2011
+**v 0.9.5 - September 20, 2011**
 ******
 1. added preliminary support for jar files by using baksmali/smali
 2. included baksmali.jar and smali.jar, both version 1.2.8
@@ -216,20 +228,20 @@ v 0.9.5 - September 20, 2011
 5. added reset persistent heap and log view app options to cleaning menu
 
 ******
-v 0.9.4 - UNRELEASED, broken and incomplete code
+**v 0.9.4 - UNRELEASED, broken and incomplete code**
 ******
 1. add warning before overwriting project folder when extracting/decompiling
 2. fixed batch optimize png function
 3. optimized menu inputs in many places
 
 ******
-v 0.9.3 - September 19, 2011
+**v 0.9.3 - September 19, 2011**
 ******
 1. auto-set project if there is only one file in modding folder
 2. fixed decompile/extraction error checking
 
 ******
-v 0.9.2 - September 19, 2011
+**v 0.9.2 - September 19, 2011**
 ******
 1. write Java heap size, on script startup, and any changes to log file
 2. write compression level on startup and any changes to log file
@@ -239,7 +251,7 @@ v 0.9.2 - September 19, 2011
 6. added option to manually set root directory
 
 ******
-v 0.9.1 - September 19, 2011
+**v 0.9.1 - September 19, 2011**
 ******
 1. added option to make generate and adblog.txt (logcat) (debug menu)
 2. made user text editor/log viewer setting persistent
@@ -248,7 +260,7 @@ v 0.9.1 - September 19, 2011
 5. added standardized input error routine
 
 ******
-v 0.9 - September 18, 2011
+**v 0.9 - September 18, 2011**
 ******
 1. added basic architecture checking, prevent running on PPC Machines
 2. added 32-bit support (uses the new architecture checking to setup) and include 32-bit and 64-bit versions of 7za and optipng.
@@ -259,19 +271,19 @@ v 0.9 - September 18, 2011
 7. added root directory check on start
 
 ******
-v 0.8 - September 18, 2011 (First public release by Jocelyn Mallon)
+**v 0.8 - September 18, 2011 (First public release by Jocelyn Mallon)**
 ******
 1. changed $maindir to "PWD -P" since OSX default readlink has no -f option
 2. added return to main menu option to project selection menu
 
 ******
-v 0.7 - UNRELEASED
+**v 0.7 - UNRELEASED**
 ******
 1. started adding advanced/comprehensive error checking
 2. added preliminary log file support
 
 ******
-v 0.6 - UNRELEASED
+**v 0.6 - UNRELEASED**
 ******
 1. added "keep" folder support to system apk compile routine
 2. added no-set-project checking in many places
@@ -279,20 +291,20 @@ v 0.6 - UNRELEASED
 4. paranoid checks for directory changes
 
 ******
-v 0.5 - UNRELEASED
+**v 0.5 - UNRELEASED**
 ******
 1. added multiple project support, project selection menu, etc.
 2. override OSX built-in rm function with one to move files to ~/.Trash
 3. added basic error checking on adb pull
 
 ******
-v 0.4 - UNRELEASED
+**v 0.4 - UNRELEASED**
 ******
 1. removed startup "clean" prompt
 2. added comprehensive "clean files/folders" menu
 
 ******
-v 0.3 - UNRELEASED - (beginning of changes by Jocelyn Mallon, 2011)
+**v 0.3 - UNRELEASED - (beginning of changes by Jocelyn Mallon, 2011)**
 ******
 1. cleaned up overall display and colorized interface
 2. set script to use OSX default bash environment
