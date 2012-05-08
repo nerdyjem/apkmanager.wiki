@@ -1,9 +1,9 @@
 ###Installation (using git & homebrew)
 
-1. git clone **##temp_replace_with_path_to_repo##** into directory of your choice.  
+1. git clone git://github.com/jocelynmallon/apkmanager.git into directory of your choice.  
 example:
 
-        cd $HOME/android; git clone xxx
+        cd $HOME/android; git clone git://github.com/jocelynmallon/apkmanager.git
 would clone the repository into a new directory:  
 
         $HOME/android/apkmanager
