@@ -1,7 +1,7 @@
 ###APK Manager for Mac OS X
 
 **version: 3.0a**  
-**Mon. May 07, 2012**
+**Tue. May 08, 2012**
 
 [CC (by-nc-sa)](http://creativecommons.org/licenses/by-nc-sa/3.0/) Jocelyn Mallon, 2011-2012  
 [http://girlintroverted.wordpress.com](http://girlintroverted.wordpress.com)
@@ -23,3 +23,4 @@ Another new **"feature"** with v3.0, is the ability to use [**Homebrew**](http:/
 3. [**Other Notes/Misc information**](https://github.com/jocelynmallon/apkmanager/wiki/Other-Notes)
 4. [**Advanced/Nerd information**](https://github.com/jocelynmallon/apkmanager/wiki/Advanced-Nerd-info)
 5. [**APKManager.app Source/info**](https://github.com/jocelynmallon/apkmanager/wiki/APKManager.app-source)
+6. [**APK Manager Changelog (v3.x)**](https://github.com/jocelynmallon/apkmanager/wiki/Changelog-v3.x)
