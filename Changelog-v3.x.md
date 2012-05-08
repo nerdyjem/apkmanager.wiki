@@ -37,3 +37,7 @@ This has the side-effect of slowing down certain operations, but I feel the effe
 15. Added an option to "View Java Source" to attempt to de-obfuscate files.
 16. APK Manager no longer includes old versions of apktool.jar (roughly half of the ~30mb dmg filesize was from old apktool.jar versions.) Instead, like dex2jar and pngout, APK Manager can automatically download them upon first attempt to change the apktool version in use.
 17. Added an option to compress/encode .9.png files without a working project
+18. Added pages to the dynamic menus (projects, keystores, apktool versions) to prevent the user needing to scroll their terminal window.
+
+*****
+Please see the [pre 3.x changelog page](https://github.com/jocelynmallon/apkmanager/wiki/Changelog-pre-3.x) for any older changes.
