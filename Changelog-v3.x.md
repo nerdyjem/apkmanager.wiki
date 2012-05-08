@@ -9,7 +9,7 @@
 Original windows version (C) 2010 by Daneshm90  
 Adapted from Linux version, by farmatito 2010
 *****
-v 3.0a - May 8, 2012
+**v 3.0a - May 8, 2012**
 *****
 1. Radically re-worked the vast majority of APK Manager back-end structure.  
 SINCE SO MUCH HAS CHANGED, PLEASE DO NOT MANUALLY UPGRADE/MOVE FILES TO YOUR OLD apk_manager FOLDER UNLESS YOU KNOW ABSOLUTELY SURE WHAT YOU ARE DOING. V3.0+ TOTALLY CHANGES THE BACKEND DIRECTORY STRUCTURE. IT IS HIGHLY RECOMMENDED THAT YOU ENSURE YOU HAVE MIGRATED ANY EXISTING USER SETTINGS AND PRIVATE KEYS TO THE NEW $HOME/.apkmanager LOCATION PRIOR TO UPGRADING TO V3.0a+.
@@ -23,7 +23,7 @@ $HOME/Library/Preferences/com.girlintroverted.apkmanager.plist
 This has the side-effect of slowing down certain operations, but I feel the effect is both barely noticable, and a worthwhile sacrifice to behave more like an actual mac application.
 
 3. Reworked APK Manager to allow the use of programs installed with [**Homebrew**](http://mxcl.github.com/homebrew/).
-4. Due to the changes to work with Homebrew, APK Manager now has an internal setup/install script that will run on first launch, or during upgrades.
+4. Due to the changes to work with Homebrew, APK Manager now has an internal setup/install script.
 5. Removed applescript Setup.app and APKManager.command, please launch APK Manager by using the new APKManager.app
 6. Added applescript APKManager.app. This handles absolute first-step setup, of creating the new plist file if it doesn't exist, and prompting the user for the location of the "apkmanager" folder if its not found automatically. You can freely move the APKManager.app into /Applications if you want, though if you use automatic updates, when updating, a new version will be automatically copied/downloaded into the apkmanager folder at every update. I'm trying to figure out a fix for this.
 7. APK Manager now supports automatic updating using git and github.com! This requires that you have git installed, either from [Homebrew](http://mxcl.github.com/homebrew/), [Macports](http://www.macports.org/), [Xcode](http://itunes.apple.com/us/app/xcode/id497799835), or the [standalone git installer](http://git-scm.com/).
