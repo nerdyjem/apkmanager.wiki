@@ -34,16 +34,16 @@ If for any reason you have errors with APK Manager that you can't resolve, I'm h
 
 6. When optimizing png images inside apk files, its important to note the tool you use: optipng, pngcrush, or pngout (if its installed.)
 
-    1. optipng: is the APK Manager default, and is decently fast and does an ok job optimizing png images. It is actually a fork of pngcrush
+    1. **optipng**: is the APK Manager default, and is decently fast and does an ok job optimizing png images. It is actually a fork of pngcrush
 
-    2. pngcrush: is the tool used by the CyanogenMod team for optimizing png images it can be faster or slower than optipng, and accordingly, can fluctuate between better and worse results, filesizes, etc.
+    2. **pngcrush**: is the tool used by the CyanogenMod team for optimizing png images it can be faster or slower than optipng, and accordingly, can fluctuate between better and worse results, filesizes, etc.
 
-    3. pngout: is a proprietary png optimization algorithm, used in commercial products. pngout is copyright [Ken Silverman](http://advsys.net/ken/utils.htm) though its not open source, command line versions have been released, free of charge. It is arguably the best png optimizing tool, though it can at times render the image un-editable after optimization, so be sure to keep a backup of your original png files before optimizing them.
+    3. **pngout**: is a proprietary png optimization algorithm, used in commercial products. pngout is copyright [Ken Silverman](http://advsys.net/ken/utils.htm) though its not open source, command line versions have been released, free of charge. It is arguably the best png optimizing tool, though it can at times render the image un-editable after optimization, so be sure to keep a backup of your original png files before optimizing them.
 
 7. If you get stuck and the log doesnot give you any indication what you are doing wrong, then please submit your log file for me to look over. And if its not a editing problem i.e its something regarding when you push or install to your phone, then post your adb log as well. To create an adb log from within APK Manager:
 
     1. Open debug menu (option 24 from main menu)
-    2. Select option "15" (create adb log)
+    2. Select option "19" (create adb log)
     3. Follow the onscreen instructions
     4. Once done, your adblog.txt file will be in root directory
 
@@ -52,12 +52,12 @@ If for any reason you have errors with APK Manager that you can't resolve, I'm h
     ```
     /system/app/SystemUI.apk
     ```
-    AND NOT
+    **AND NOT**
     ```
     /system/app/systemui.apk
     ```
 
-9. If decompiling and compiling large jar files (framework.jar, etc.) you will probably get java out of memory errors if you don't increase the heap size to at least 128mb.
+9. If decompiling and compiling large jar files (framework.jar, etc.) you will probably get java out of memory errors if you don't increase the heap size to at least 256mb.
 
 10. If you have other problems, and the log file doesn't seem to be much help and you honestly can't figure out why, please go to the debug menu, and look for the current root directory. If that directory is somehow not where you cloned/copied apk_manager you WILL have errors. Also, please submit your log file for me to review, since this should never happen. The directory is listed towards the top:
 ```
