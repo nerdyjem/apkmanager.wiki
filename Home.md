@@ -24,4 +24,4 @@ Another new **"feature"** with v3.0, is the ability to use [**Homebrew**](http:/
 4. [**Other Notes/Misc information**](https://github.com/jocelynmallon/apkmanager/wiki/Other-Notes)
 5. [**Advanced/Nerd information**](https://github.com/jocelynmallon/apkmanager/wiki/Advanced-Nerd-info)
 6. [**APKManager.app Source/info**](https://github.com/jocelynmallon/apkmanager/wiki/APKManager.app-source)
-7. [**APK Manager Changelog (v3.x)**](https://github.com/jocelynmallon/apkmanager/wiki/Changelog-v3.x)
+7. [**APK Manager Changelog**](https://github.com/jocelynmallon/apkmanager/wiki/Changelog)
