@@ -1,7 +1,7 @@
 ###APK Manager for Mac OS X
 
-**version: 3.0a**  
-**Tue. May 08, 2012**
+**version: 3.0b**  
+**Fri. May 11, 2012**
 
 [CC (by-nc-sa)](http://creativecommons.org/licenses/by-nc-sa/3.0/) Jocelyn Mallon, 2011-2012  
 [http://girlintroverted.wordpress.com](http://girlintroverted.wordpress.com)
@@ -27,6 +27,9 @@ This has the side-effect of slowing down certain operations, but I feel the effe
 5. Removed applescript Setup.app and APKManager.command, please launch APK Manager by using the new APKManager.app
 6. Added applescript APKManager.app. This handles absolute first-step setup, of creating the new plist file if it doesn't exist, and prompting the user for the location of the "apkmanager" folder if its not found automatically. You can freely move the APKManager.app into /Applications if you want, though if you use automatic updates, when updating, a new version will be automatically copied/downloaded into the apkmanager folder at every update. I'm trying to figure out a fix for this.
 7. APK Manager now supports automatic updating using git and github.com! This requires that you have git installed, either from [Homebrew](http://mxcl.github.com/homebrew/), [Macports](http://www.macports.org/), [Xcode](http://itunes.apple.com/us/app/xcode/id497799835), or the [standalone git installer](http://git-scm.com/).
+    1. By default, APK Manager will only check for automatic updates once/week. This interval/frequency can be changed to anything from 1 day to 31 days in the new automatic updates menu (from main menu, option 24, then option 8)
+    2. By default APK Manager will check for updates on the 'master' branch, currently the only branch at time of v3.0beta release. In the future, once 3.0 can be considered stable, I plan on adding a beta/develop channel, and pushing my work in progress to github regularly. Users will be able to change branches to help test new features, fixes, etc., once that happens.
+    3. One caveat of the Automatic update process, if APK Manager does actually pull in new changes from github, or if APK Manager has to switch branches during the update process, it will automatically exit once finished. I just don't currently know any other way of dumping the old script(s) from memory and running the updated versions automatically.
 8. Automatic updates can be setup regardless of whether or not APK Manager was setup to use Homebrew, assuming "git" is installed.
 9. Added a 'wrapper' script for all java based application calls.
 10. Changed the APK Manager banner text to be dynamically generated. This really won't matter for users, but it saves me time when preparing new releases.
