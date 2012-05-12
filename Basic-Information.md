@@ -1,5 +1,11 @@
 ###So, what is this anyway?:
 
+**Q**. Where did the custom folder icon go with v3.0?  
+**A**. Git is retarded when it comes to the OSX 'icon' resource files, so the icon is ignored by the git repository. It is however available here to download on dropbox, just click the link below.
+
+![apk manager folder icon](http://i.imgur.com/TbqfN.jpg)  
+[apk_manager_folder_icon.zip](http://dl.dropbox.com/u/9401664/APK%20Manager/apk_manager_folder_icon.zip)
+
 **Q**. So How does APK Manager work anyway?  
 **A**. Uhm, this might be a long answer.
 
