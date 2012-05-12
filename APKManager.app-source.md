@@ -3,7 +3,7 @@
 So, in an attempt to make sure people don't somehow screw up the APKManager.app file (because honestly, its something I'd probably wind up doing myself) I've saved the applet **'run only'** from within AppleScript Editor.
 
 However, I understand this can be distressing for some people, so here is the source-code for the applet, try it out yourself if you want!  
-([or grab the source .scpt file here on google drive](https://docs.google.com/file/d/0BxBFVjJQRATdTHMyQmFrbHJISXM/edit).)
+([or grab the source .scpt file here](https://github.com/downloads/jocelynmallon/apkmanager/APKManager.scpt).)
 
 ```
 to getApkmFolder()
