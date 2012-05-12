@@ -1,7 +1,7 @@
 ###APK Manager for Mac OS X
 
-**version: 3.0a**  
-**Tue. May 08, 2012**
+**version: 3.0b**  
+**Fri. May 11, 2012**
 
 [CC (by-nc-sa)](http://creativecommons.org/licenses/by-nc-sa/3.0/) Jocelyn Mallon, 2011-2012  
 [http://girlintroverted.wordpress.com](http://girlintroverted.wordpress.com)
