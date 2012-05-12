@@ -55,6 +55,8 @@ And because of that, APK Manager has a fixed directory structure **(./other, ./o
 **Q**. Ok, why the long explanation again?  
 **A**. Mostly to segue into the next section, ;)
 
-Basically, in order for the main APK Manager script (./other/main.sh) to function, it has to both know where itself and all required programs physically reside on disk, and APKManager.app does this by making a symbolic link to ./other/main.sh in /usr/local/bin
+Basically, in order for the main APK Manager script (./other/main.sh) to function, it has to both know where itself and all required programs physically reside on disk, and it does this by referencing the location to itself inside the script. So when you first run APKManager.app (or first launch ./other/main.sh from the command line) it saves the directory where it found itself 'maindir' into the com.girlintroverted.apkmanager.plist file and then recalls this on ever subsequent run. So if 'maindir' can't be found, then APK Manager can't setup your path for ./other/lib, ./other/bin, etc. and won't function.
 
-So assuming you don't move the **apkmanager** folder, once you run APKManager.app the very first time, and the symbolic link is created, you can move the actual .app file anywhere you want. But if you move the **apkmanager** folder, then make sure you either replace the .app file, or manually create a new symbolic link ([**see next section**](https://github.com/jocelynmallon/apkmanager/wiki/Advanced-Nerd-info).)
+In the future, I'll probably try and just bury all files inside APKManager.app, and reference everything based on the location of APKManager.app but I didn't want to drag out the wait for v3.0 release any longer than I already have.
+
+For additional information, please ([**see 'advanced/nerd info' section**](https://github.com/jocelynmallon/apkmanager/wiki/Advanced-Nerd-info).)
