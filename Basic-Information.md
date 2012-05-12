@@ -9,7 +9,7 @@
 **Q**. So How does APK Manager work anyway?  
 **A**. Uhm, this might be a long answer.
 
-The first thing to know is that APK Manager is by itself, just a poorly written, horribly organized, utterly massive (~4000+ lines) shell script to automate other tools. All it does is present these tools in a prettier (well, marginally better at least) interface.
+The first thing to know is that APK Manager is by itself, just a poorly written, horribly organized, utterly massive (~4500+ lines) shell script to automate other tools. All it does is present these tools in a prettier (well, in my opinion) interface.
 
 So what other tools does APK Manager use to function?
 
