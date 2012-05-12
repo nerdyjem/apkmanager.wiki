@@ -79,20 +79,14 @@ can literally be a lifesaver if something ever goes wrong.
 
 Some helpful links to check out:
 
-1. This has some great information on bash (the default OSX shell) startup files:  
-[http://blog.toddwerth.com/entries/4](http://blog.toddwerth.com/entries/4)
+1. This has some great information on bash (the default OSX shell) startup files: [http://blog.toddwerth.com/entries/4](http://blog.toddwerth.com/entries/4)
 
-2. And this link has the official GNU reference manual for the bash shell:
-[http://www.gnu.org/s/bash/manual/bash.html](http://www.gnu.org/s/bash/manual/bash.html)
+2. And this link has the official GNU reference manual for the bash shell: [http://www.gnu.org/s/bash/manual/bash.html](http://www.gnu.org/s/bash/manual/bash.html)
 
-3. This is a super handy shell script to add "bookmarks" to bash:
-[http://blog.toddwerth.com/entries/12](http://blog.toddwerth.com/entries/12)
+3. This is a super handy shell script to add "bookmarks" to bash: [http://blog.toddwerth.com/entries/12](http://blog.toddwerth.com/entries/12)
 
-4. This is an amazing plugin for the Apple Terminal.app; I can't life without it.
-[http://totalterminal.binaryage.com/](http://totalterminal.binaryage.com/)
+4. This is an amazing plugin for the Apple Terminal.app; I can't live without it. [http://totalterminal.binaryage.com/](http://totalterminal.binaryage.com/)
 
-5. This is my favorite package manager for osx, if you ever need GNU tools that Apple doesn't include by default with OSX, try this:
-[http://mxcl.github.com/homebrew/](http://mxcl.github.com/homebrew/)
+5. This is my favorite package manager for osx, if you ever need GNU tools that Apple doesn't include by default with OSX, try this: [http://mxcl.github.com/homebrew/](http://mxcl.github.com/homebrew/)
 
-6. An alternate package manager for Mac OS X, my personal experiences with it have been very good, it just ran slower for me than homebrew.
-[http://www.macports.org/](http://www.macports.org/)
+6. An alternate package manager for Mac OS X, my personal experiences with it have been very good, it just ran slower for me than homebrew. [http://www.macports.org/](http://www.macports.org/)
