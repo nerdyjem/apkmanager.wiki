@@ -20,8 +20,8 @@ Another new **"feature"** with v3.0, is the ability to use [**Homebrew**](http:/
 ****
 1. [**Basic Installation information**](https://github.com/jocelynmallon/apkmanager/wiki/Installation)
 2. [**Basic tips and tricks, etc.**](https://github.com/jocelynmallon/apkmanager/wiki/General-Tips)
-3. [**Other information/semi-FAQ**](https://github.com/jocelynmallon/apkmanager/wiki/Basic-Information)
-4. [**About/semi-FAQ**](https://github.com/jocelynmallon/apkmanager/wiki/Other-Notes)
+3. [**About/semi-FAQ**](https://github.com/jocelynmallon/apkmanager/wiki/Basic-Information)
+4. [**Other Notes, etc.**](https://github.com/jocelynmallon/apkmanager/wiki/Other-Notes)
 5. [**Advanced/Nerd information**](https://github.com/jocelynmallon/apkmanager/wiki/Advanced-Nerd-info)
 6. [**APKManager.app Source/info**](https://github.com/jocelynmallon/apkmanager/wiki/APKManager.app-source)
 7. [**APK Manager Changelog**](https://github.com/jocelynmallon/apkmanager/wiki/Changelog)
