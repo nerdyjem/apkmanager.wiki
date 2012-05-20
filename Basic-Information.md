@@ -1,5 +1,10 @@
 ###So, what is this anyway?:
 
+**Q**. I'm having some kind of problem with apkmanager, is there a first-step troubleshooting suggestion?  
+**A**. Not really, I haven't really made it that far yet with documentation, etc. That said, I'd suggest trashing the .plist (preferences) file and try again. You can find the plist file here:
+```
+$HOME/Library/Preferences/com.girlintroverted.apkmanager.plist
+```
 **Q**. Where did the custom folder icon go with v3.0?  
 **A**. Git is retarded when it comes to the OSX 'icon' resource files, so the icon is ignored by the git repository. It is however available here to download on dropbox, just click the link below.
 
