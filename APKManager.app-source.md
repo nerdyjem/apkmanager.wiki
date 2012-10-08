@@ -2,6 +2,10 @@
 
 So, in an attempt to make sure people don't somehow screw up the APKManager.app file (because honestly, its something I'd probably wind up doing myself) I've saved the applet **'run only'** from within AppleScript Editor.
 
+This now uses a simple 'c' script to read key codes, and allows the user to force reset their home directory selection by holing down the "command" key at launch. All credit for the c script belongs to Craig Williams, care of the apple mailing list post here: [http://lists.apple.com/archives/applescript-users/2009/Sep/msg00374.html](http://lists.apple.com/archives/applescript-users/2009/Sep/msg00374.html)
+
+The source file I used to compile "keys" is verbatim from that message, but nonetheless can be downloaded [here](https://github.com/downloads/jocelynmallon/apkmanager/keys.m).
+
 However, I understand this can be distressing for some people, so here is the source-code for the applet, try it out yourself if you want!  
 ([or grab the source .scpt file here](https://github.com/downloads/jocelynmallon/apkmanager/APKManager.scpt).)
 
@@ -12,6 +16,21 @@ to getApkmFolder()
 	set apkmFolder to do shell script "dirname \"" & tempTwo & "other\""
 	do shell script "defaults write com.girlintroverted.apkmanager maindir \"" & apkmFolder & "\""
 end getApkmFolder
+
+to resetApkmFolder()
+	do shell script "defaults write \"" & prefFileName & "\" maindir ERROR"
+end resetApkmFolder
+
+to checkOptionKey()
+	try
+		set mpath to get (path to me)
+		set ppath to get (POSIX path of mpath)
+		set startupKey to (do shell script "cd " & ppath & ";./Contents/MacOS/keys cmd")
+		if startupKey is "1" then
+			do shell script ("defaults write com.girlintroverted.apkmanager maindir ERROR")
+		end if
+	end try
+end checkOptionKey
 
 to makeExecutable(mainDir)
 	try
@@ -62,6 +81,9 @@ on run
 			getApkmFolder()
 		else
 			if plistExist is "true" then
+				try
+					checkOptionKey()
+				end try
 				try
 					set mainDir to setMainDir()
 					if mainDir is "ERROR" then
