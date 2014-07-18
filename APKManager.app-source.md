@@ -7,7 +7,6 @@ This now uses a simple 'c' script to read key codes, and allows the user to forc
 The source file I used to compile "keys" is verbatim from that message, but nonetheless can be downloaded [here](https://github.com/downloads/jocelynmallon/apkmanager/keys.m).
 
 However, I understand this can be distressing for some people, so here is the source-code for the applet, try it out yourself if you want!  
-([or grab the source .scpt file here](https://github.com/downloads/jocelynmallon/apkmanager/APKManager.scpt).)
 
 ```
 to getApkmFolder()
@@ -45,7 +44,7 @@ to runApkm(mainDir)
 	tell application "Terminal"
 		try
 			activate
-			set newTab to do script ""
+			set newTab to do script "/bin/sh"
 			set number of columns of newTab to 100
 			set number of rows of newTab to 39
 			set title displays shell path of newTab to false
