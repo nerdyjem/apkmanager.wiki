@@ -44,14 +44,14 @@ to runApkm(mainDir)
 	tell application "Terminal"
 		try
 			activate
-			set newTab to do script "/bin/sh"
+			set newTab to do script ""
 			set number of columns of newTab to 100
 			set number of rows of newTab to 39
 			set title displays shell path of newTab to false
 			set title displays device name of newTab to false
 			set title displays custom title of newTab to true
 			set custom title of newTab to "APK Manager"
-			do script "if [ $(command -v apkm) ]; then apkm; else \"" & mainDir & "/other/main.sh\"; fi; exit" in newTab
+			do script "/bin/sh -c exec test $(command -v apkm) && apkm && exit || \"" & mainDir & "/other/main.sh\" && exit" in newTab
 		on error
 			do shell script "defaults write com.girlintroverted.apkmanager maindir ERROR"
 			display dialog "APK Manager encountered an error trying to launch the shell script, please try again."
