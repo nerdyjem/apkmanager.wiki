@@ -1,4 +1,4 @@
-###Installation (using git & homebrew)
+### Installation (using git & homebrew)
 
 1. git clone git://github.com/jocelynmallon/apkmanager.git into directory of your choice.  
 example:
