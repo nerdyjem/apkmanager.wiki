@@ -1,4 +1,4 @@
-###APK Manager for Mac OS X
+### APK Manager for Mac OS X
 
 **version: 3.0b**  
 **Fri. May 11, 2012**
@@ -10,7 +10,7 @@ Original windows version (C) 2010 by Daneshm90
 Adapted from Linux version, by farmatito 2010
 *****
 
-###Basic Information:
+### Basic Information:
 
 Starting with version 3.0a, this script is setup by default to be run from the finder by double-clicking the "APKManager.app" icon. This is a wrapper application written in apple-script, that will prompt the user for the apkmanager folder on first run, and **should** prompt for it again if the folder is moved and the script errors.
 
