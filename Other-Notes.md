@@ -1,4 +1,4 @@
-###Other Notes:
+### Other Notes:
 
 APK Manager for Mac OS X was written and designed for my own personal use, and originally configured solely for light text, on a dark terminal background. Over the course of its release history, I built in the option to set dark/black text with light backgrounds. However it does not actually change the background color you have set in your default terminal application.
 
