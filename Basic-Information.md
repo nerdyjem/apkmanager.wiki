@@ -1,4 +1,4 @@
-###So, what is this anyway?:
+### So, what is this anyway?:
 
 **Q**. I'm having some kind of problem with apkmanager, is there a first-step troubleshooting suggestion?  
 **A**. Not really, I haven't really made it that far yet with documentation, etc. That said, I'd suggest trashing the .plist (preferences) file and try again. You can find the plist file here:
