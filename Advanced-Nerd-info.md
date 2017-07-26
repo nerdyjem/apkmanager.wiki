@@ -1,4 +1,4 @@
-###Advanced/Nerd info, shell script usage, etc.:
+### Advanced/Nerd info, shell script usage, etc.:
 
 For some technical users, you may prefer to simply use APKManager from the command line. This is done by launching the main shell script (main.sh) directly. This file can be found in the apkmanager/other directory.
 
