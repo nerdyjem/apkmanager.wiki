@@ -1,4 +1,4 @@
-###Source to APKManager.app
+### Source to APKManager.app
 
 So, in an attempt to make sure people don't somehow screw up the APKManager.app file (because honestly, its something I'd probably wind up doing myself) I've saved the applet **'run only'** from within AppleScript Editor.
 
