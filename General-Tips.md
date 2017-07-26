@@ -1,4 +1,4 @@
-## #APK Manager for Mac OS X
+### APK Manager for Mac OS X
 
 **version: 3.0b**  
 **Fri. May 11, 2012**
